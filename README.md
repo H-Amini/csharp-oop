@@ -46,6 +46,16 @@ Polymorphism lets several types respond to the same request in their own ways. T
 
 **Inheritance and polymorphism** — Inheritance describes a relationship between general and specialized types. Polymorphism describes different responses to a shared request and can work without a shared base class.
 
+## Practical object-oriented design
+
+### Dependency Injection (DI)
+
+With dependency injection, an object receives the services it needs from outside. An order service can receive a message sender when it is created. In production the sender can deliver an SMS, while in a test it can record the message. The [Dependency Inversion Principle (DIP)](https://github.com/H-Amini/csharp-solid/blob/main/README.md#topic-dependencyinversion) guides the order service toward a delivery contract. DI supplies an implementation of that contract.
+
+### Composition
+
+With composition, an object delegates parts of its work to collaborators. A checkout can delegate tax calculation and shipping selection to independent components. When tax rules vary by country and shipping rules vary by weight, each component can be replaced and tested independently. Inheritance fits when the specialized type can honor all the promises of the general type.
+
 ---
 
 [The five SOLID principles](https://github.com/H-Amini/csharp-solid) · [Software design patterns](https://github.com/H-Amini/csharp-design-patterns)
