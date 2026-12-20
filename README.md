@@ -5,7 +5,7 @@
 This repository explains the four core OOP concepts through small, practical C# examples (refunds, session expiry, audit logs, invoices, etc.).  
 The goal is not just to define the terms, but to show **where they help in real backend code**.
 
-## What you'll learn
+## Topics covered
 
 - How **Encapsulation** protects business rules and object state
 - How **Abstraction** exposes the right contract for a use case
@@ -85,7 +85,7 @@ With dependency injection, an object receives the services it needs from outside
 
 With composition, an object delegates parts of its work to collaborators. A checkout can delegate tax calculation and shipping selection to independent components. When tax rules vary by country and shipping rules vary by weight, each component can be replaced and tested independently. Inheritance fits when the specialized type can honor all the promises of the general type.
 
-## Suggested learning path
+## Reading order
 
 1. Read **Encapsulation** and run the tests
 2. Compare **Abstraction** vs Encapsulation
