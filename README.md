@@ -1,8 +1,37 @@
 [راهنمای فارسی](README.fa.md)
 
-# Object-oriented programming
+# Object-Oriented Programming in C# (Practical Examples)
 
-Object-oriented programming models a problem through objects with state and behavior. In a store, an order tracks its status, inventory governs availability, and a shipping method quotes a price. Four concepts help determine where those responsibilities belong.
+This repository explains the four core OOP concepts through small, practical C# examples (refunds, session expiry, audit logs, invoices, etc.).  
+The goal is not just to define the terms, but to show **where they help in real backend code**.
+
+## What you'll learn
+
+- How **Encapsulation** protects business rules and object state
+- How **Abstraction** exposes the right contract for a use case
+- When **Inheritance** is a good fit (and when it is risky)
+- How **Polymorphism** removes `if/else` branching by behavior
+- How OOP connects to practical design choices like **Dependency Injection** and **Composition**
+
+## Repository structure
+
+- `Encapsulation.cs` — state + rules kept together
+- `Abstraction.cs` — focusing on what the caller needs
+- `Inheritance.cs` — specialized type extending a general type
+- `Polymorphism.cs` — same request, different implementations
+- `Tests.cs` — runnable examples / assertions (xUnit)
+- `Examples.Tests.csproj` — test project
+- `README.fa.md` — Persian guide
+
+## Run the examples
+
+With the .NET 10 SDK installed:
+
+```sh
+dotnet test
+```
+
+You can also open the `.cs` files and read them in the same order as the concepts below.
 
 ## Core concepts
 
@@ -55,6 +84,13 @@ With dependency injection, an object receives the services it needs from outside
 ### Composition
 
 With composition, an object delegates parts of its work to collaborators. A checkout can delegate tax calculation and shipping selection to independent components. When tax rules vary by country and shipping rules vary by weight, each component can be replaced and tested independently. Inheritance fits when the specialized type can honor all the promises of the general type.
+
+## Suggested learning path
+
+1. Read **Encapsulation** and run the tests
+2. Compare **Abstraction** vs Encapsulation
+3. Study **Inheritance** and check the "is-a" contract carefully
+4. Finish with **Polymorphism** and see how it simplifies callers
 
 ---
 
